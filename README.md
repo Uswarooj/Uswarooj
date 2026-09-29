@@ -2,7 +2,7 @@
 
 # USWA AROOJ
 
-### Cyber Security Engineer | AI Automation Engineer | Security Research
+### Full-Stack Developer | AI Engineer | Cybersecurity Engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=1000&color=B388FF&center=true&vCenter=true&width=760&lines=Cybersecurity+%7C+AI+Automation+%7C+OSINT;Security+Research+%7C+Python+Automation;Building+Secure+%26+Intelligent+Systems" />
 
@@ -237,7 +237,7 @@ Modern web application work involving frontend, backend, APIs, data handling, te
 <td width="8%" align="center" valign="middle"><h3>01</h3></td>
 <td width="92%" valign="top">
 
-### Cyber Security Team Lead | AI Automation Engineer
+### Cyber Security Team Lead | AI Automation Engineer — Brandlya
 
 Leading cybersecurity and AI automation initiatives across security research, security automation, OSINT, application security, Python-based tooling, and intelligent workflow development.
 
