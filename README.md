@@ -33,8 +33,34 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="40" height="40" alt="Redis" title="Redis" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub" />
 
 </div>
+
+### Tools & Technologies
+
+**Languages:** Python 3.11+, JavaScript ES6+, TypeScript, SQL, HTML, CSS
+
+**Frontend:** React, Next.js 14/15, React 19, responsive bilingual English/Urdu interfaces, admin dashboards
+
+**Backend:** Node.js, NestJS, FastAPI, REST API, Webhooks, WebSockets (Socket.io), NextAuth, secure authentication, API security
+
+**Databases:** PostgreSQL, MongoDB, SQLite, Redis
+
+**DevOps:** Docker, Linux/Unix, SSH, VPN, DNS and subdomain management, Vercel, CI/CD (GitHub Actions), Git/GitHub, k6 load testing, npm
+
+**AI/LLM:** agent design and orchestration, multi-agent architectures, RAG, function calling, prompt engineering, intent classification, entity extraction, Gemini and OpenAI APIs, workflow automation, MCP
+
+**AI Tools:** Claude Code (daily, with sub-agents), ChatGPT, Gemini, Cursor
+
+**Cybersecurity:** vulnerability assessment, penetration testing, web and network security, OWASP Top 10, secure authentication, digital forensics, OSINT, threat modeling, security audits
+
+**Security Tools:** Nmap, Wireshark, Burp Suite, OWASP ZAP, Metasploit, theHarvester, FTK Imager, Autopsy, Procmon, Any.Run, Kali Linux
+
+**Leadership & Delivery:** team leadership, project planning, SDLC, architecture documentation, engineering standards, runbooks/SOPs, PR code review, QA coordination, mentoring, ClickUp, Postman, Streamlit
 
 ### Featured Work
 
@@ -48,8 +74,23 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 - **Secorty-Agent** — Office security agent for defensive endpoint monitoring on office PCs. *(Private work — Brandlya)*
 - **ai-job-scraper** — Automated multi-source job scraper and AI-powered evaluation engine for finding remote jobs. *(Private)*
 - **medspa-scraper** — Google Maps grid-scraping pipeline for medspa clinics, with email and decision-maker enrichment. *(Private)*
+- **Nexus** — AI-powered B2B lead-intelligence dashboard. *(Public repository: [nexus-matrix-aggregator](https://github.com/Uswarooj/nexus-matrix-aggregator))*
+- **SearchBrite** — Event-date extraction solved with one generic script. *(Private)*
+- **Learning Agent** — AI learning agent. *(Private)*
+- **JobPilot** — AI/automation project for job search. *(Private)*
+- **Mentorship** — Mentorship project. *(Private)*
+- **OSINT Speaker Harvester** — OSINT speaker-harvesting tool. *(Private)*
 
 > Professional and company-owned systems are represented at a high level. Proprietary source code, credentials, internal infrastructure, private architecture, and confidential business information are not exposed.
+
+### 🏆 Key Achievements
+
+- Shipped **13 products end to end** at Brandlya.
+- Built pipelines processing **24,000+ URLs/hour** and **30,000+ records/month**.
+- Load tested Workora with k6: **200 concurrent users**, then **1,000 concurrent users**.
+- Built Hobbit with **39,601 passport-destination pairs** in English and Urdu.
+- Solved SearchBrite event-date extraction with **one generic script**.
+- Built live AI systems: **Fiverr CSR** and **WhatsApp reporting** using MCP with human approval.
 
 ### Stats
 
@@ -66,9 +107,25 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 | Role | Organization | Period |
 | --- | --- | --- |
 | Cyber Security Team Lead & AI Automation Engineer | Brandlya | 2026–Present |
-| Coding & AI Instructor | Codingal | — |
+| — | Slidelya | February 2026 – April 2026 |
+| Coding & AI Instructor | Codingal | August 2025 – September 2025 |
 | Cybersecurity Intern | Digital Empowerment Pakistan | July 2025 – August 2025 |
+| — | AlphaCoder | June 2025 – July 2025 |
 | Digital Forensics Intern | Cyborts | June 2025 – July 2025 |
+
+### 🎓 Education & Certifications
+
+**Education**
+- **BS Information Technology (Cyber Security and AI Automation)** — International Islamic University, Islamabad
+
+**Certifications**
+- CEH
+- CHFI
+- Digital Forensics Certification (Cyborts)
+
+**Languages**
+- English — Fluent
+- Urdu — Native
 
 <details>
 <summary><strong>Uswa's Coding Journey</strong></summary>
