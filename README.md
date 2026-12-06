@@ -1,35 +1,17 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%80%94+Uswa+Arooj;Full-Stack+Developer+%7C+AI+Engineer;Cybersecurity+Engineer;Security-first.+Ship+secure+systems." alt="Typing animation: whoami Uswa Arooj" />
-</div>
-```bash
-┌──[uswa@github]─[~]
-└──╼ $ whoami
-USWA AROOJ
-┌──[uswa@github]─[~]
-└──╼ $ cat role.txt
-Cyber Security Team Lead & AI Automation Engineer
-Full-Stack Developer | AI Engineer | Cybersecurity Engineer
-building secure, intelligent systems. 13 products shipped end to end.
-┌──[uswa@github]─[~]
-└──╼ $ ./connect.sh
-[+] GitHub   : github.com/Uswarooj
-[+] LinkedIn : linkedin.com/in/uswaarooj
-[+] Email    : uswaarooj1411@gmail.com
-[+] Status   : available for full-time remote work
-```
-<div align="center">
-[![GitHub followers](https://img.shields.io/github/followers/Uswarooj?style=flat-square&logo=github&logoColor=00FF41&labelColor=0d1117&color=00FF41)](https://github.com/Uswarooj)
-[![GitHub stars](https://img.shields.io/github/stars/Uswarooj?affiliations=OWNER&style=flat-square&logo=github&logoColor=00FF41&labelColor=0d1117&color=00FF41)](https://github.com/Uswarooj?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00FF41?style=flat-square&logo=linkedin&logoColor=000000&labelColor=0d1117)](https://linkedin.com/in/uswaarooj)
-[![Email](https://img.shields.io/badge/Email-00FF41?style=flat-square&logo=gmail&logoColor=000000&labelColor=0d1117)](mailto:uswaarooj1411@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I%27m+Uswa+Arooj;Full-Stack+Developer+%7C+AI+Engineer;Cybersecurity+Engineer" alt="Typing animation: Uswa Arooj" />
+<h1>USWA AROOJ</h1>
+<strong>Cyber Security Team Lead &amp; AI Automation Engineer</strong>
+<br>
+Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure, intelligent systems. 13 products shipped end to end.
+<br><br>
+<a href="https://github.com/Uswarooj"><img src="https://img.shields.io/github/followers/Uswarooj?style=for-the-badge&logo=github&logoColor=white" alt="GitHub followers" /></a>
+<a href="https://github.com/Uswarooj?tab=repositories"><img src="https://img.shields.io/github/stars/Uswarooj?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white" alt="GitHub stars" /></a>
+<a href="https://linkedin.com/in/uswaarooj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:uswaarooj1411@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 ---
-```
-# ============================================================
-#  $ cat /home/uswa/languages_and_tools.txt
-# ============================================================
-```
-### Languages and Tools
+### 💻 Languages and Tools
 <div align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
@@ -50,7 +32,7 @@ building secure, intelligent systems. 13 products shipped end to end.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub" />
 </div>
-### Tools & Technologies
+### 🛠 Tools & Technologies
 **Languages:** Python 3.11+, JavaScript ES6+, TypeScript, SQL, HTML, CSS
 **Frontend:** React, Next.js 14/15, React 19, responsive bilingual English/Urdu interfaces, admin dashboards
 **Backend:** Node.js, NestJS, FastAPI, REST API, Webhooks, WebSockets (Socket.io), NextAuth, secure authentication, API security
@@ -61,20 +43,8 @@ building secure, intelligent systems. 13 products shipped end to end.
 **Cybersecurity:** vulnerability assessment, penetration testing, web and network security, OWASP Top 10, secure authentication, digital forensics, OSINT, threat modeling, security audits
 **Security Tools:** Nmap, Wireshark, Burp Suite, OWASP ZAP, Metasploit, theHarvester, FTK Imager, Autopsy, Procmon, Any.Run, Kali Linux
 **Leadership & Delivery:** team leadership, project planning, SDLC, architecture documentation, engineering standards, runbooks/SOPs, PR code review, QA coordination, mentoring, ClickUp, Postman, Streamlit
-```
-# ============================================================
-#  $ ./security_arsenal.sh --list
-#  Certifications: CEH | CHFI | Digital Forensics (Cyborts)
-#  Focus: pentest · forensics · OSINT · secure auth · API security
-# ============================================================
-```
 ---
-```
-# ============================================================
-#  $ ls ~/featured-work/
-# ============================================================
-```
-### Featured Work
+### 💼 Featured Work
 - **[nexus-matrix-aggregator](https://github.com/Uswarooj/nexus-matrix-aggregator)** — AI-powered B2B lead-intelligence dashboard: RSS news aggregation with Gemini analysis flagging breaches, outages, and automation opportunities.
 - **Workora** — AI-powered task management and team accountability platform, built as a smarter alternative to ClickUp, Asana, and Linear. *(Private work — Brandlya)*
 - **SEO-tool** — SEO platform: paste a URL to scan it, review problems, approve fixes, and verify them on the live site. *(Private)*
@@ -93,12 +63,7 @@ building secure, intelligent systems. 13 products shipped end to end.
 - **OSINT Speaker Harvester** — OSINT speaker-harvesting tool. *(Private)*
 > Professional and company-owned systems are represented at a high level. Proprietary source code, credentials, internal infrastructure, private architecture, and confidential business information are not exposed.
 ---
-```
-# ============================================================
-#  $ cat ~/achievements.log
-# ============================================================
-```
-### Key Achievements
+### 🏆 Key Achievements
 - Shipped **13 products end to end** at Brandlya.
 - Built pipelines processing **24,000+ URLs/hour** and **30,000+ records/month**.
 - Load tested Workora with k6: **200 concurrent users**, then **1,000 concurrent users**.
@@ -106,32 +71,14 @@ building secure, intelligent systems. 13 products shipped end to end.
 - Solved SearchBrite event-date extraction with **one generic script**.
 - Built live AI systems: **Fiverr CSR** and **WhatsApp reporting** using MCP with human approval.
 ---
-```
-# ============================================================
-#  $ ./stats.sh
-# ============================================================
-```
-### Stats
-```bash
-┌──[uswa@github]─[~]
-└──╼ $ ./stats.sh
-[+] total contributions : 1,831        (as of 2026-12-06)
-[+] current streak      : 7 days
-[+] longest streak      : 8 days
-[+] products shipped    : 13 end to end
-```
+### 📊 Stats
 <div align="center">
-![Uswa Arooj's GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Uswarooj&theme=dark)
-![Uswa Arooj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Uswarooj&show_icons=true&theme=dark)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Uswarooj&theme=dark" alt="Uswa Arooj's GitHub streak" />
+<br>
+<img src="https://github-readme-stats.vercel.app/api?username=Uswarooj&show_icons=true&theme=tokyonight" alt="Uswa Arooj's GitHub stats" />
 </div>
-> Note: the github-readme-stats card above may show as alt text while that service is paused (503 DEPLOYMENT_PAUSED, verified 2026-12-06). The streak card and the terminal output above carry the stats meanwhile — the stats card will render again on its own when the service resumes.
 ---
-```
-# ============================================================
-#  $ cat /var/log/experience.log
-# ============================================================
-```
-### Professional Experience
+### 💼 Professional Experience
 | Role | Organization | Period |
 | --- | --- | --- |
 | Cyber Security Team Lead & AI Automation Engineer | Brandlya | 2026–Present |
@@ -141,12 +88,7 @@ building secure, intelligent systems. 13 products shipped end to end.
 | Project Manager / Team Lead | AlphaCoder | June 2025 – July 2025 |
 | Digital Forensics Intern | Cyborts | June 2025 – July 2025 |
 ---
-```
-# ============================================================
-#  $ cat /etc/credentials.conf
-# ============================================================
-```
-### Education & Certifications
+### 🎓 Education & Certifications
 **Education**
 - **BS Information Technology (Cyber Security and AI Automation)** — International Islamic University, Islamabad
 **Certifications**
@@ -157,15 +99,7 @@ building secure, intelligent systems. 13 products shipped end to end.
 - English — Fluent
 - Urdu — Native
 ---
-<details>
-<summary><strong>$ cat ~/coding_journey.txt</strong></summary>
-<br>
+### 📖 Uswa's Coding Journey
 I came to engineering through cybersecurity. I trained in CEH and CHFI, and worked hands-on in digital forensics, including a Digital Forensics Internship at Cyborts. I also completed a Cybersecurity Internship at Digital Empowerment Pakistan.
 My final-year project was ApnaDairy. From there, I moved into full-stack development and AI automation, and I now lead a cybersecurity team at Brandlya, where I have shipped 13 products end to end.
 I build secure, intelligent systems — and I teach what I learn as a Coding & AI Instructor at Codingal.
-</details>
-```bash
-┌──[uswa@github]─[~]
-└──╼ $ exit
-[+] session closed — thanks for visiting. Stay secure.
-```
