@@ -1,6 +1,6 @@
 <div align="center">
 
-# USWA AROOJ
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2bd6,100:00e5ff&height=200&section=header&text=USWA%20AROOJ&fontSize=60&fontColor=0d0221&fontAlignY=35&desc=Cyber%20Security%20Team%20Lead%20and%20AI%20Automation%20Engineer%20at%20Brandlya&descAlignY=60&descSize=18&descAlign=center" alt="USWA AROOJ — Neon Cyberpunk Banner" />
 
 **Cyber Security Team Lead & AI Automation Engineer at Brandlya**
 
@@ -8,14 +8,21 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 
 [![GitHub followers](https://img.shields.io/github/followers/Uswarooj?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Uswarooj)
 [![GitHub stars](https://img.shields.io/github/stars/Uswarooj?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white)](https://github.com/Uswarooj?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/uswaarooj)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uswaarooj1411@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF2BD6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/uswaarooj)
+[![Email](https://img.shields.io/badge/Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:uswaarooj1411@gmail.com)
 
 </div>
 
+```bash
+$ whoami — Uswa Arooj
+> Full-Stack Developer | AI Engineer | Cybersecurity Engineer
+> Cyber Security Team Lead & AI Automation Engineer at Brandlya
+> building secure, intelligent systems — 13 products shipped end to end.
+```
+
 ---
 
-### Languages and Tools
+### >_ Languages and Tools
 
 <div align="center">
 
@@ -40,7 +47,7 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 
 </div>
 
-### Tools & Technologies
+### // Tools & Technologies
 
 **Languages:** Python 3.11+, JavaScript ES6+, TypeScript, SQL, HTML, CSS
 
@@ -62,7 +69,7 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 
 **Leadership & Delivery:** team leadership, project planning, SDLC, architecture documentation, engineering standards, runbooks/SOPs, PR code review, QA coordination, mentoring, ClickUp, Postman, Streamlit
 
-### Featured Work
+### >_ Featured Work
 
 - **[nexus-matrix-aggregator](https://github.com/Uswarooj/nexus-matrix-aggregator)** — AI-powered B2B lead-intelligence dashboard: RSS news aggregation with Gemini analysis flagging breaches, outages, and automation opportunities.
 - **Workora** — AI-powered task management and team accountability platform, built as a smarter alternative to ClickUp, Asana, and Linear. *(Private work — Brandlya)*
@@ -83,7 +90,7 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 
 > Professional and company-owned systems are represented at a high level. Proprietary source code, credentials, internal infrastructure, private architecture, and confidential business information are not exposed.
 
-### 🏆 Key Achievements
+### // 🏆 Key Achievements
 
 - Shipped **13 products end to end** at Brandlya.
 - Built pipelines processing **24,000+ URLs/hour** and **30,000+ records/month**.
@@ -92,17 +99,17 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 - Solved SearchBrite event-date extraction with **one generic script**.
 - Built live AI systems: **Fiverr CSR** and **WhatsApp reporting** using MCP with human approval.
 
-### Stats
+### >_ Stats
 
 <div align="center">
 
-![Uswa Arooj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Uswarooj&show_icons=true&theme=gruvbox)
+![Uswa Arooj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Uswarooj&show_icons=true&theme=radical&hide_border=true)
 
-![Uswa Arooj's GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Uswarooj&theme=gruvbox)
+![Uswa Arooj's GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Uswarooj&theme=radical&hide_border=true)
 
 </div>
 
-### Professional Experience
+### // Professional Experience
 
 | Role | Organization | Period |
 | --- | --- | --- |
@@ -113,7 +120,7 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 | Project Manager / Team Lead | AlphaCoder | June 2025 – July 2025 |
 | Digital Forensics Intern | Cyborts | June 2025 – July 2025 |
 
-### 🎓 Education & Certifications
+### // 🎓 Education & Certifications
 
 **Education**
 - **BS Information Technology (Cyber Security and AI Automation)** — International Islamic University, Islamabad
@@ -139,3 +146,9 @@ My final-year project was ApnaDairy. From there, I moved into full-stack develop
 I build secure, intelligent systems — and I teach what I learn as a Coding & AI Instructor at Codingal.
 
 </details>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2bd6,100:00e5ff&height=120&section=footer" alt="Neon Cyberpunk Footer" />
+
+</div>
