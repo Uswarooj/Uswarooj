@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2bd6,100:00e5ff&height=200&section=header&text=USWA%20AROOJ&fontSize=60&fontColor=0d0221&fontAlignY=35&desc=Cyber%20Security%20Team%20Lead%20and%20AI%20Automation%20Engineer%20at%20Brandlya&descAlignY=60&descSize=18&descAlign=center" alt="USWA AROOJ — Neon Cyberpunk Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2bd6,100:00e5ff&height=200&section=header&text=USWA%20AROOJ&fontSize=60&fontColor=0d0221&fontAlignY=35&desc=Cyber%20Security%20Team%20Lead%20%26%20AI%20Automation%20Engineer&descAlignY=60&descSize=18&descAlign=center" alt="USWA AROOJ — Neon Cyberpunk Banner" />
 
-**Cyber Security Team Lead & AI Automation Engineer at Brandlya**
+**Cyber Security Team Lead & AI Automation Engineer**
 
 Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure, intelligent systems. 13 products shipped end to end.
 
@@ -16,7 +16,7 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 ```bash
 $ whoami — Uswa Arooj
 > Full-Stack Developer | AI Engineer | Cybersecurity Engineer
-> Cyber Security Team Lead & AI Automation Engineer at Brandlya
+> Cyber Security Team Lead & AI Automation Engineer
 > building secure, intelligent systems — 13 products shipped end to end.
 ```
 
