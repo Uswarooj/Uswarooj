@@ -31,12 +31,12 @@
 <div align="center">
 <strong>Full-Stack Developer | AI Engineer | Cybersecurity Engineer</strong>
 📍Islamabad, Pakistan<br><br> Open to full-time remote opportunities<br>
-  <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" /></a>
+ <br> <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
-<p><em>💬 "Security-first. Ship secure systems."</em></p>
+<p><em> "Security-first. Ship secure systems."</em></p>
 <a href="https://linkedin.com/in/uswaarooj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:uswaarooj1411@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <div align="center">
