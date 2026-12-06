@@ -74,7 +74,7 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 - **Secorty-Agent** — Office security agent for defensive endpoint monitoring on office PCs. *(Private work — Brandlya)*
 - **ai-job-scraper** — Automated multi-source job scraper and AI-powered evaluation engine for finding remote jobs. *(Private)*
 - **medspa-scraper** — Google Maps grid-scraping pipeline for medspa clinics, with email and decision-maker enrichment. *(Private)*
-- **Nexus** — AI-powered B2B lead-intelligence dashboard. *(Public repository: [nexus-matrix-aggregator](https://github.com/Uswarooj/nexus-matrix-aggregator))*
+- **Nexus** — self-hosted team chat platform with real-time messaging, calling and screen sharing. *(Private work — Brandlya)*
 - **SearchBrite** — Event-date extraction solved with one generic script. *(Private)*
 - **Learning Agent** — AI learning agent. *(Private)*
 - **JobPilot** — AI/automation project for job search. *(Private)*
@@ -107,10 +107,10 @@ Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure,
 | Role | Organization | Period |
 | --- | --- | --- |
 | Cyber Security Team Lead & AI Automation Engineer | Brandlya | 2026–Present |
-| — | Slidelya | February 2026 – April 2026 |
+| Junior Pitch Deck Designer | Slidelya | February 2026 – April 2026 |
 | Coding & AI Instructor | Codingal | August 2025 – September 2025 |
 | Cybersecurity Intern | Digital Empowerment Pakistan | July 2025 – August 2025 |
-| — | AlphaCoder | June 2025 – July 2025 |
+| Project Manager / Team Lead | AlphaCoder | June 2025 – July 2025 |
 | Digital Forensics Intern | Cyborts | June 2025 – July 2025 |
 
 ### 🎓 Education & Certifications
