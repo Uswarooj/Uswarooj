@@ -2,393 +2,83 @@
 
 # USWA AROOJ
 
-### Full-Stack Developer | AI Engineer | Cybersecurity Engineer
+**Cyber Security Team Lead & AI Automation Engineer at Brandlya**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=1000&color=B388FF&center=true&vCenter=true&width=760&lines=Cybersecurity+%7C+AI+Automation+%7C+OSINT;Security+Research+%7C+Python+Automation;Building+Secure+%26+Intelligent+Systems" />
+Full-Stack Developer | AI Engineer | Cybersecurity Engineer — building secure, intelligent systems. 13 products shipped end to end.
 
-<br>
-
-<a href="https://github.com/Uswarooj">
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF">
-</a>
-&nbsp;
-<a href=www.linkedin.com/in/uswaarooj">
-<img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2">
-</a>
-&nbsp;
-<a href="mailto:uswaarooj1411@gmail.com">
-<img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335">
-</a>
+[![GitHub followers](https://img.shields.io/github/followers/Uswarooj?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Uswarooj)
+[![GitHub stars](https://img.shields.io/github/stars/Uswarooj?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=white)](https://github.com/Uswarooj?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/uswaarooj)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uswaarooj1411@gmail.com)
 
 </div>
 
 ---
 
-<div align="center">
-
-## ABOUT ME
-
-</div>
-
-I am a **Cyber Security Engineer and AI Automation Engineer** focused on building practical systems across cybersecurity, artificial intelligence, automation, OSINT, intelligence gathering, and modern software engineering.
-
-My work combines security research, security automation, Python tooling, OSINT workflows, web research, data processing, AI-assisted systems, intelligent search, business automation, application testing, APIs, and SaaS-oriented applications.
-
-I enjoy transforming complex and repetitive processes into systems that are **automated, intelligent, reliable, and security-conscious**.
-
-My engineering philosophy is simple:
-
-**Build securely. Automate intelligently. Solve real problems.**
-
----
+### Languages and Tools
 
 <div align="center">
 
-## CONTRIBUTION ACTIVITY
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="95%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="40" height="40" alt="NestJS" title="NestJS" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" title="MongoDB" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="40" height="40" alt="SQLite" title="SQLite" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="40" height="40" alt="Redis" title="Redis" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />
 
 </div>
 
----
+### Featured Work
+
+- **[nexus-matrix-aggregator](https://github.com/Uswarooj/nexus-matrix-aggregator)** — AI-powered B2B lead-intelligence dashboard: RSS news aggregation with Gemini analysis flagging breaches, outages, and automation opportunities.
+- **Workora** — AI-powered task management and team accountability platform, built as a smarter alternative to ClickUp, Asana, and Linear. *(Private work — Brandlya)*
+- **SEO-tool** — SEO platform: paste a URL to scan it, review problems, approve fixes, and verify them on the live site. *(Private)*
+- **Healthcare-RCM-Lead-Engine** — Multi-phase pipeline for hyper-verified, high-intent Revenue Cycle Management (RCM) sales leads. *(Private)*
+- **Hobbit** — Global event finder that finds events anywhere in the world and tells you the trip cost and visa requirement. *(Private work — Brandlya)*
+- **Founder-copilot** — AI co-founder that takes a non-technical founder from a raw idea to a prepared launch, validating the idea against real, web-sourced evidence. *(Private work — Brandlya)*
+- **Haram-Finder** — App that helps you find your group inside Masjid al-Haram without calling, with live location sharing and a Qibla-style direction arrow. *(Private work — Brandlya)*
+- **Secorty-Agent** — Office security agent for defensive endpoint monitoring on office PCs. *(Private work — Brandlya)*
+- **ai-job-scraper** — Automated multi-source job scraper and AI-powered evaluation engine for finding remote jobs. *(Private)*
+- **medspa-scraper** — Google Maps grid-scraping pipeline for medspa clinics, with email and decision-maker enrichment. *(Private)*
+
+> Professional and company-owned systems are represented at a high level. Proprietary source code, credentials, internal infrastructure, private architecture, and confidential business information are not exposed.
+
+### Stats
 
 <div align="center">
 
-## WHAT I DO
+![Uswa Arooj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Uswarooj&show_icons=true&theme=gruvbox)
 
-<br>
-
-<sub><strong>SECURITY ENGINEERING</strong></sub>
-
-<img src="https://img.shields.io/badge/Security_Research-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Security_Automation-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Web_App_Security-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Vulnerability_Assessment-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Network_Security-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Secure_SDLC-161B22?style=for-the-badge&logoColor=B388FF">
-
-<br><br>
-
-<sub><strong>AI &amp; AUTOMATION</strong></sub>
-
-<img src="https://img.shields.io/badge/AI_Agents-161B22?style=for-the-badge&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/AI_Automation-161B22?style=for-the-badge&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/Intelligent_Workflows-161B22?style=for-the-badge&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/LLM_Workflows-161B22?style=for-the-badge&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/Business_Automation-161B22?style=for-the-badge&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/API_Automation-161B22?style=for-the-badge&logoColor=FF6EC7">
-
-<br><br>
-
-<sub><strong>INTELLIGENCE</strong></sub>
-
-<img src="https://img.shields.io/badge/OSINT-161B22?style=for-the-badge&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Threat_Intelligence-161B22?style=for-the-badge&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Web_Research-161B22?style=for-the-badge&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Information_Gathering-161B22?style=for-the-badge&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Search_Automation-161B22?style=for-the-badge&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Data_Extraction-161B22?style=for-the-badge&logoColor=9D4EDD">
+![Uswa Arooj's GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Uswarooj&theme=gruvbox)
 
 </div>
 
----
+### Professional Experience
 
-<div align="center">
+| Role | Organization | Period |
+| --- | --- | --- |
+| Cyber Security Team Lead & AI Automation Engineer | Brandlya | 2026–Present |
+| Coding & AI Instructor | Codingal | — |
+| Cybersecurity Intern | Digital Empowerment Pakistan | July 2025 – August 2025 |
+| Digital Forensics Intern | Cyborts | June 2025 – July 2025 |
 
-## TECHNOLOGY STACK
-
-<br>
-
-<sub><strong>PROGRAMMING</strong></sub>
-
-<img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=B388FF">
-<img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=B388FF">
-<img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=B388FF">
-<img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=B388FF">
-<img src="https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css3&logoColor=B388FF">
-
-<br><br>
-
-<sub><strong>WEB &amp; BACKEND</strong></sub>
-
-<img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=node.js&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logoColor=FF6EC7">
-<img src="https://img.shields.io/badge/Vercel-161B22?style=for-the-badge&logo=vercel&logoColor=FF6EC7">
-
-<br><br>
-
-<sub><strong>DEVELOPMENT</strong></sub>
-
-<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Postman-161B22?style=for-the-badge&logo=postman&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/Windows-161B22?style=for-the-badge&logo=windows&logoColor=9D4EDD">
-
-</div>
-
----
-
-<div align="center">
-
-## SECURITY TOOLKIT
+<details>
+<summary><strong>Uswa's Coding Journey</strong></summary>
 
 <br>
 
-<img src="https://img.shields.io/badge/Kali_Linux-161B22?style=for-the-badge&logo=kalilinux&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Nmap-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Burp_Suite-161B22?style=for-the-badge&logo=burpsuite&logoColor=FF6633">
-<img src="https://img.shields.io/badge/Wireshark-161B22?style=for-the-badge&logo=wireshark&logoColor=9D4EDD">
+I came to engineering through cybersecurity. I trained in CEH and CHFI, and worked hands-on in digital forensics, including a Digital Forensics Internship at Cyborts. I also completed a Cybersecurity Internship at Digital Empowerment Pakistan.
 
-<br><br>
+My final-year project was ApnaDairy. From there, I moved into full-stack development and AI automation, and I now lead a cybersecurity team at Brandlya, where I have shipped 13 products end to end.
 
-<img src="https://img.shields.io/badge/Metasploit-161B22?style=for-the-badge&logo=metasploit&logoColor=B388FF">
-<img src="https://img.shields.io/badge/OWASP_ZAP-161B22?style=for-the-badge&logo=owasp&logoColor=9D4EDD">
-<img src="https://img.shields.io/badge/OpenVAS-161B22?style=for-the-badge&logoColor=B388FF">
-<img src="https://img.shields.io/badge/Snort-161B22?style=for-the-badge&logoColor=FF6EC7">
+I build secure, intelligent systems — and I teach what I learn as a Coding & AI Instructor at Codingal.
 
-</div>
-
----
-
-<div align="center">
-
-## FEATURED WORK
-
-<p align="center">
-Professional and company-owned systems are represented at a high level. Proprietary source code, credentials, internal infrastructure, private architecture, and confidential business information are not exposed.
-</p>
-
-<br>
-
-![](https://img.shields.io/badge/AI%20OPERATIONS%20COPILOT-161B22?style=for-the-badge&color=161B22&labelColor=B388FF)
-
-AI-assisted system designed around agency operations, customer-service workflows, and repetitive business processes.
-
-`AI Automation` `TypeScript` `Intelligent Workflows` `Business Automation`
-
-<br>
-
-![](https://img.shields.io/badge/INTELLIGENT%20SEARCH%20PLATFORM-161B22?style=for-the-badge&color=161B22&labelColor=FF6EC7)
-
-Search-oriented system focused on information discovery, automated processing, structured results, and intelligent search workflows.
-
-`TypeScript` `Search Systems` `Data Processing` `Automation`
-
-<br>
-
-![](https://img.shields.io/badge/OSINT%20RESEARCH%20PIPELINE-161B22?style=for-the-badge&color=161B22&labelColor=9D4EDD)
-
-Python-based automation for researching publicly available speaker, event, and professional information and organizing collected data.
-
-`Python` `OSINT` `Web Research` `Data Extraction`
-
-<br>
-
-![](https://img.shields.io/badge/PROFESSIONAL%20INTELLIGENCE%20SYSTEM-161B22?style=for-the-badge&color=161B22&labelColor=B388FF)
-
-Automation workflow for discovering and organizing publicly available professional information for research and business workflows.
-
-`Automation` `Web Research` `Data Processing` `Intelligence`
-
-<br>
-
-![](https://img.shields.io/badge/SOCIAL%20INTELLIGENCE%20PIPELINE-161B22?style=for-the-badge&color=161B22&labelColor=FF6EC7)
-
-Public-data intelligence workflow for discovering relevant social content and processing publicly available engagement information for lead research.
-
-`Python` `Web Scraping` `OSINT` `Lead Intelligence`
-
-<br>
-
-![](https://img.shields.io/badge/BUSINESS%20WEB%20PLATFORM-161B22?style=for-the-badge&color=161B22&labelColor=9D4EDD)
-
-Modern web application work involving frontend, backend, APIs, data handling, testing, deployment, and automation.
-
-`JavaScript` `React` `Node.js` `MongoDB` `APIs` `Vercel`
-
-</div>
-
-
-
-</td>
-
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## PROFESSIONAL EXPERIENCE
-
-</div>
-
-<table width="100%">
-
-<tr>
-<td width="8%" align="center" valign="middle"><h3>01</h3></td>
-<td width="92%" valign="top">
-
-### Cyber Security Team Lead | AI Automation Engineer — Brandlya
-
-Leading cybersecurity and AI automation initiatives across security research, security automation, OSINT, application security, Python-based tooling, and intelligent workflow development.
-
-- Lead security research, vulnerability assessment, and security automation workflows.
-- Design and develop Python-based security tools and automation utilities.
-- Lead OSINT and intelligence-gathering workflows using publicly available information.
-- Lead the development of AI-assisted automation workflows for research, analysis, and operational processes.
-- Establish security-conscious engineering practices across automation and application workflows.
-
-</td>
-</tr>
-
-<tr><td colspan="2"><br></td></tr>
-
-<tr>
-<td width="8%" align="center" valign="middle"><h3>02</h3></td>
-<td width="92%" valign="top">
-
-### Cybersecurity Intern
-**Digital Empowerment Pakistan &nbsp;·&nbsp; July 2025 – August 2025**
-
-- Supported cybersecurity monitoring, security assessments, and vulnerability identification activities.
-- Assisted with security awareness initiatives and cybersecurity best practices.
-- Participated in controlled security exercises and risk-analysis activities.
-- Contributed to technical documentation and security-related reporting.
-- Gained practical exposure to cybersecurity operations, assessment methodologies, and security controls.
-
-</td>
-</tr>
-
-<tr><td colspan="2"><br></td></tr>
-
-<tr>
-<td width="8%" align="center" valign="middle"><h3>03</h3></td>
-<td width="92%" valign="top">
-
-### Digital Forensics Intern
-**Cyborts &nbsp;·&nbsp; June 2025 – July 2025**
-
-- Participated in practical digital-forensics investigations and structured forensic workflows.
-- Investigated compromised systems and analyzed relevant digital artifacts.
-- Analyzed Windows event logs, registry artifacts, and persistence indicators using FTK Imager, Autopsy, and Wireshark.
-- Documented forensic findings and contributed to technical investigation reports.
-
-</td>
-</tr>
-
-<tr><td colspan="2"><br></td></tr>
-
-<tr>
-<td width="8%" align="center" valign="middle"><h3>04</h3></td>
-<td width="92%" valign="top">
-
-### Coding & AI Instructor | Codingal
-
-Teaching programming and AI concepts through practical learning, technical projects, and hands-on instruction.
-
-</td>
-</tr>
-
-<tr><td colspan="2"><br></td></tr>
-
-<tr>
-<td width="8%" align="center" valign="middle"><h3>05</h3></td>
-<td width="92%" valign="top">
-
-### Junior Pitch Deck Designer
-
-Professional pitch deck and presentation design combining visual communication, business storytelling, and technical presentation.
-
-</td>
-</tr>
-
-</table>
-
----
-
-<div align="center">
-
-## CURRENT DIRECTION
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2600&pause=900&color=FF6EC7&center=true&vCenter=true&width=700&lines=Security+Engineering;Security+Automation;AI+Security;Detection+Engineering;Cloud+Security;AI+Agents">
-
-<br><br>
-
-### Cybersecurity × Artificial Intelligence × Automation
-
-<p align="center">
-My long-term direction is focused on building systems that are <strong>secure, intelligent, maintainable, and useful in real operational environments</strong>.
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-## ENGINEERING PRINCIPLES
-
-<br>
-
-![](https://img.shields.io/badge/SECURITY-161B22?style=for-the-badge&color=161B22&labelColor=B388FF)
-
-Build with security in mind.
-
-<br>
-
-![](https://img.shields.io/badge/AUTOMATION-161B22?style=for-the-badge&color=161B22&labelColor=FF6EC7)
-
-Eliminate repetitive work.
-
-<br>
-
-![](https://img.shields.io/badge/INTELLIGENCE-161B22?style=for-the-badge&color=161B22&labelColor=9D4EDD)
-
-Use AI where it creates real value.
-
-<br>
-
-![](https://img.shields.io/badge/RELIABILITY-161B22?style=for-the-badge&color=161B22&labelColor=B388FF)
-
-Build systems that can be maintained.
-
-</div>
-
----
-
-<div align="center">
-
-## GITHUB ACTIVITY
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Uswarooj&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B388FF&icon_color=FF6EC7&text_color=C9D1D9&rank_icon=github" height="180">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Uswarooj&hide_border=true&background=0D1117&ring=B388FF&fire=FF6EC7&currStreakLabel=B388FF&sideLabels=C9D1D9&dates=8B949E" height="180">
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Uswarooj&bg_color=0D1117&color=B388FF&line=B388FF&point=FF6EC7&area=true&hide_border=true" width="95%">
-
-</div>
-
----
-
-<div align="center">
-
-
-Cybersecurity · AI Automation · Security Research · Intelligent Systems
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Uswarooj&label=PROFILE+VIEWS&color=B388FF&style=flat-square">
-
-</div>
+</details>
