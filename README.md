@@ -28,26 +28,27 @@
 </td>
 <td valign="middle">
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=6,10,16,20&height=140&text=USWA%20AROOJ&fontSize=52&fontColor=ffffff&desc=Cyber%20Security%20Team%20Lead%20and%20AI%20Automation%20Engineer&descSize=18&descAlignY=75" alt="USWA AROOJ — Cyber Security Team Lead and AI Automation Engineer" width="100%" />
+<div align="center">
 <strong>Full-Stack Developer | AI Engineer | Cybersecurity Engineer</strong>
 📍 Islamabad, Pakistan<br>💼 Open to full-time remote opportunities
-<div align="center">
   <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
-</div>
-<blockquote><em>💬 "Security-first. Ship secure systems."</em></blockquote>
+<p><em>💬 "Security-first. Ship secure systems."</em></p>
 <a href="https://linkedin.com/in/uswaarooj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:uswaarooj1411@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<div align="center">
+
+⭐ <strong>0</strong> Stars &nbsp;·&nbsp; 📊 <strong>1,831</strong> Contributions &nbsp;·&nbsp; 📦 <strong>37</strong> Repositories &nbsp;·&nbsp; 👥 <strong>2</strong> Followers
+
+</div>
+</div>
 </td>
 </tr>
 </table>
 
-| 🟪 Stars | 🟦 Contributions | 🟧 Repositories | 🟥 Followers |
-| :---: | :---: | :---: | :---: |
-| **0** | **1,831** | **37** | **2** |
-| ▱▱▱▱▱▱▱▱▱▱ | ▰▰▰▰▰▰▰▰▰▰ | ▰▰▰▰▱▱▱▱▱▱ | ▰▱▱▱▱▱▱▱▱▱ |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,16,20&height=70&section=footer" alt="" />
 
@@ -112,17 +113,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,16,20&height=70&section=footer" alt="" />
 
-## 📊 Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Uswarooj&theme=tokyonight" alt="Uswa Arooj's GitHub streak" />
-
-</div>
-
-1,831 total contributions · current streak 7 days · longest streak 8 days (as of 2026-12-06)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,16,20&height=70&section=footer" alt="" />
 
 ## 💼 Professional Experience
 
