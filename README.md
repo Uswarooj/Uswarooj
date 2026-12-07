@@ -39,7 +39,7 @@
 <p><em> "Security-first. Ship secure systems."</em></p>
 <a href="https://linkedin.com/in/uswaarooj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:uswaarooj1411@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://contra.com/uswa_arooj_um1h67wn"><img src="https://img.shields.io/badge/Contra-000000?style=for-the-badge&logo=contra&logoColor=white" alt="Contra" /></a>a>
+  <a href="https://contra.com/uswa_arooj_um1h67wn"><img src="https://img.shields.io/badge/Contra-000000?style=for-the-badge&logo=contra&logoColor=white" alt="Contra" /></a>
 <div align="center">
 
 
