@@ -30,7 +30,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=6,10,16,20&height=140&text=USWA%20AROOJ&fontSize=52&fontColor=ffffff&desc=Cyber%20Security%20Team%20Lead%20and%20AI%20Automation%20Engineer&descSize=18&descAlignY=75" alt="USWA AROOJ — Cyber Security Team Lead and AI Automation Engineer" width="100%" />
 <div align="center">
 <strong>Full-Stack Developer | AI Engineer | Cybersecurity Engineer</strong>
-Islamabad, Pakistan<br><br> Open to full-time remote opportunities<br>
+<br> Islamabad, Pakistan<br><br> Open to full-time remote opportunities<br>
  <br> <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
 <a href="https://github.com/Uswarooj"><img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></a>
