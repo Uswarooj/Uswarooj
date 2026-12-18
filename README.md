@@ -154,7 +154,7 @@
 
 I came to engineering through cybersecurity. I trained in CEH and CHFI, and worked hands-on in digital forensics, including a Digital Forensics Internship at Cyborts. I also completed a Cybersecurity Internship at Digital Empowerment Pakistan.
 
-My final-year project was ApnaDairy. From there, I moved into full-stack development and AI automation, and I now lead a cybersecurity team at Brandlya, where I have shipped 20 products end to end.
+My final-year project was HR AI Management System. From there, I moved into full-stack development and AI automation, and I now lead a cybersecurity team at Brandlya, where I have shipped 20 products end to end.
 
 I build secure, intelligent systems — and I teach what I learn as a Coding & AI Instructor at Codingal.
 
